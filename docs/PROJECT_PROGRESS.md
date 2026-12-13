@@ -50,12 +50,12 @@
 
 - [x] Update README with verified build and quality-check commands
 - [x] Update final milestone validation results
-- [ ] Review final Git status and ignored build output
-- [ ] Create conventional milestone commit
-- [ ] Configure GitHub remote
-- [ ] Push feature branch to remote
+- [x] Review final Git status and ignored build output
+- [x] Create conventional milestone commit
+- [x] Configure GitHub remote
+- [x] Push feature branch to remote
 
-**Status:** Implementation and local validation complete; Git delivery pending.
+**Status:** Milestone 01 complete; implementation, validation, commit, and GitHub push verified.
 
 **Validation note:** Debug and Release builds completed successfully.
 Both configurations passed the two current GoogleTest cases.
@@ -63,5 +63,6 @@ The Debug application launched successfully and its initial window was
 visually inspected. clang-format passed, clang-tidy reported no remaining
 project-code warnings, and Cppcheck completed without findings.
 
-The Git commit and remote push remain pending. Do not mark them complete
-until the corresponding commands have succeeded.
+Git commit 0f8316f was created successfully and pushed to the GitHub
+feature branch `feature/milestone-01-project-foundation`.
+
