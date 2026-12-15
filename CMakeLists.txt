@@ -20,6 +20,12 @@ find_package(Qt6 6.12 REQUIRED COMPONENTS Widgets)
 
 add_executable(digital_signal_trace_explorer
     src/main.cpp
+    src/core/Logging.cpp
+    src/core/AppSettings.cpp
+    src/core/RecentFileHistory.cpp
+    include/dste/core/Logging.h
+    include/dste/core/AppSettings.h
+    include/dste/core/RecentFileHistory.h
     src/ui/MainWindow.cpp
     src/ui/MainWindow.h
 )

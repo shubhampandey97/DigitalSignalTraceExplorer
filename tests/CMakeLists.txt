@@ -15,6 +15,14 @@ FetchContent_MakeAvailable(googletest)
 
 add_executable(dste_tests
     unit/AppInfoTests.cpp
+    unit/ProjectErrorTests.cpp
+    unit/LoggingTests.cpp
+    unit/AppSettingsTests.cpp
+    unit/OwnershipTests.cpp
+    unit/RecentFileHistoryTests.cpp
+    ../src/core/Logging.cpp
+    ../src/core/AppSettings.cpp
+    ../src/core/RecentFileHistory.cpp
 )
 
 target_include_directories(dste_tests
@@ -25,6 +33,7 @@ target_include_directories(dste_tests
 target_link_libraries(dste_tests
     PRIVATE
         GTest::gtest_main
+        Qt6::Core
 )
 
 target_compile_features(dste_tests PRIVATE cxx_std_17)
